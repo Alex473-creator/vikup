@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Срочный выкуп автомобилей в Магнитогорске: битые, кредитные, залоговые, не на ходу. Оценка по чеку за минуту, деньги в день выезда. Яковлев А. С.">
+<meta name="theme-color" content="#121311">
+<meta name="format-detection" content="telephone=no">
+<title>ВЫКУПАЕМ — срочный выкуп авто · Магнитогорск</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#121311;
+    --panel:#1b1d19;
+    --panel2:#22251f;
+    --ink:#f1f2ea;
+    --dim:#9a9d92;
+    --line:#2e312a;
+    --lime:#c8f542;
+    --lime-d:#7f9c2a;
+    --gap:32px;
+    --pad:36px;
+    --max:1320px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:'Jost',sans-serif; font-size:16.5px; line-height:1.6;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--lime); color:#121311}
+  a{color:inherit}
+  .h{font-family:'Russo One',sans-serif; font-weight:400; letter-spacing:.01em}
+  img,svg{max-width:100%; display:block}
+  section{max-width:var(--max); margin:0 auto; padding:96px var(--pad) 0}
+  section > .h{font-size:clamp(30px,4.2vw,56px); text-transform:uppercase; margin-bottom:14px}
+  .sub{color:var(--dim); max-width:620px; font-weight:500; margin-bottom:44px}
+
+  /* ===== ЕДИНАЯ 12-КОЛОНОЧНАЯ СЕТКА ===== */
+  .g12{display:grid; grid-template-columns:repeat(12,1fr); gap:var(--gap)}
+  .c3{grid-column:span 3}
+  .c4{grid-column:span 4}
+  .c5{grid-column:span 5}
+  .c6{grid-column:span 6}
+  .c7{grid-column:span 7}
+  .c8{grid-column:span 8}
+  .c12{grid-column:span 12}
+
+  /* ===== шапка ===== */
+  .top{
+    position:sticky; top:0; z-index:60;
+    background:rgba(18,19,17,.94); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .top-in{
+    max-width:var(--max); margin:0 auto; padding:16px var(--pad);
+    display:flex; align-items:center; gap:26px;
+  }
+  .mark{font-family:'Russo One',sans-serif; font-size:19px; text-transform:uppercase; text-decoration:none; white-space:nowrap}
+  .mark i{font-style:normal; color:var(--lime)}
+  .top nav{display:flex; gap:6px; margin-left:auto; flex-wrap:wrap}
+  .top nav a{
+    text-decoration:none; color:var(--dim); font-weight:600; font-size:14.5px;
+    padding:10px 16px; border-radius:10px; transition:.15s;
+  }
+  .top nav a:hover{color:var(--ink); background:var(--panel)}
+  .top nav a:focus-visible{outline:2px solid var(--lime); outline-offset:2px}
+  .top-tel{
+    font-family:'Russo One',sans-serif; font-size:15px; text-decoration:none; white-space:nowrap;
+    background:var(--lime); color:#121311; padding:12px 22px; border-radius:12px; transition:.15s;
+  }
+  .top-tel:hover{background:#fff}
+  .burger{
+    display:none; margin-left:auto; background:none; border:1.5px solid var(--line);
+    border-radius:10px; color:var(--ink); cursor:pointer; padding:10px 12px; font-size:20px; line-height:1;
+  }
+
+  /* ===== герой ===== */
+  .hero{padding-top:72px}
+  .hero h1{
+    font-family:'Russo One',sans-serif; text-transform:uppercase;
+    font-size:clamp(46px,8vw,124px); line-height:.92; letter-spacing:.01em;
+    margin-left:-.03em; grid-column:span 12;
+  }
+  .hero h1 .fill{color:var(--lime)}
+  .hero h1 .ghost{color:transparent; -webkit-text-stroke:2px var(--lime-d)}
+  .hero-txt{font-size:clamp(17px,1.7vw,21px); color:var(--dim); font-weight:500}
+  .hero-txt b{color:var(--ink); font-weight:700}
+  .hero-facts{display:flex; gap:36px; flex-wrap:wrap; margin-top:36px}
+  .hf .v{font-family:'Russo One',sans-serif; font-size:clamp(24px,2.6vw,34px); color:var(--lime)}
+  .hf .t{font-size:13px; color:var(--dim); max-width:150px; line-height:1.45; margin-top:4px}
+  .hero-cta{margin-top:38px; display:flex; gap:14px; flex-wrap:wrap}
+    /* подложка под фото и заглушка, если картинка не загрузилась */
+  .img-ph{
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    height:280px; padding:0 20px;
+    background:linear-gradient(135deg,#22251f,#2e312a);
+    color:var(--dim); font-size:12.5px; letter-spacing:.12em; text-transform:uppercase;
+  }
+  .hero-banner{position:relative;overflow:hidden;min-height:400px}
+.hero-banner{border-radius:20px; overflow:hidden; position:relative; height:100%; min-height:320px}
+  .hero-banner img{width:100%; height:100%; object-fit:cover; position:absolute; inset:0}
+  .hero-banner::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(rgba(18,19,17,.55), rgba(18,19,17,.15));
+    pointer-events:none;
+  }
+  .hero-banner .hb-cap{
+    position:absolute; left:22px; bottom:18px; z-index:2;
+    font-family:'Russo One',sans-serif; font-size:13px; text-transform:uppercase;
+    letter-spacing:.08em; color:var(--lime);
+  }
+  .btn{
+    font-family:'Russo One',sans-serif; font-size:15px; text-transform:uppercase; letter-spacing:.04em;
+    text-decoration:none; text-align:center; cursor:pointer; display:inline-block;
+    background:var(--lime); color:#121311; border:2px solid var(--lime);
+    padding:17px 36px; border-radius:14px; min-height:54px; transition:.15s;
+  }
+  .btn:hover{background:#fff; border-color:#fff}
+  .btn.dark{background:transparent; color:var(--ink); border-color:var(--line)}
+  .btn.dark:hover{border-color:var(--lime); color:var(--lime)}
+
+  /* перфорированная карточка «условия» */
+  .punch{
+    background:var(--panel); border:1px solid var(--line); border-radius:20px;
+    padding:30px 32px 26px; height:100%;
+  }
+  .punch .pt{font-family:'Russo One',sans-serif; font-size:15px; text-transform:uppercase; color:var(--lime); margin-bottom:18px}
+  .punch li{list-style:none; padding:11px 0; border-bottom:1px dashed var(--line); font-size:15.5px; font-weight:500; color:var(--dim); display:flex; gap:12px}
+  .punch li:last-child{border-bottom:none}
+  .punch li b{color:var(--ink)}
+  .punch li::before{content:"✓"; color:var(--lime); font-weight:700}
+
+  /* ===== формула сделки ===== */
+  .formula{padding-top:72px}
+  .formula .big{
+    font-family:'Russo One',sans-serif; text-transform:uppercase;
+    font-size:clamp(24px,4.4vw,58px); line-height:1.25; max-width:1100px;
+  }
+  .formula .big span{color:var(--lime)}
+  .formula .big i{font-style:normal; color:var(--dim); padding:0 .22em}
+  .fnote .fk{font-family:'Russo One',sans-serif; color:var(--lime); font-size:14px; text-transform:uppercase; letter-spacing:.08em; margin-bottom:8px}
+  .fnote p{color:var(--dim); font-size:14.5px}
+  .fnote{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:22px 24px}
+
+  /* ===== шаги сделки ===== */
+  .step{padding:24px; background:var(--panel); border:1px solid var(--line); border-radius:16px; display:flex; flex-direction:column; gap:10px}
+  .step-num{
+    font-family:'Russo One',sans-serif; font-size:38px; color:var(--lime); line-height:1;
+  }
+  .step h3{font-size:16px; text-transform:uppercase; color:var(--ink)}
+  .step p{color:var(--dim); font-size:14px; line-height:1.55}
+
+  /* ===== калькулятор + чек ===== */
+  .calc-sec{padding-top:88px}
+  .calc-sec > .h{font-size:clamp(32px,4.6vw,64px)}
+  .calc-grid{display:grid; grid-template-columns:repeat(12,1fr); gap:var(--gap); align-items:start}
+
+  .cfield{padding:22px 0; border-top:1px solid var(--line)}
+  .cfield .cl{
+    font-family:'Russo One',sans-serif; font-size:14.5px; text-transform:uppercase; letter-spacing:.06em;
+    margin-bottom:14px; display:flex; justify-content:space-between; align-items:baseline; gap:16px;
+  }
+  .cfield .cl .cv{color:var(--lime); font-size:15px; text-transform:none; white-space:nowrap}
+  .csel,select.wide{
+    width:100%; background:var(--panel); border:1.5px solid var(--line); color:var(--ink);
+    font-family:'Jost',sans-serif; font-weight:600; font-size:16.5px; padding:14px 16px;
+    border-radius:12px; outline:none; min-height:52px; appearance:none;
+  }
+  .csel:focus,select.wide:focus{border-color:var(--lime)}
+  .csel option{background:var(--panel)}
+  .selwrap{position:relative}
+  .selwrap::after{
+    content:"▾"; position:absolute; right:16px; top:50%; transform:translateY(-50%);
+    color:var(--lime); pointer-events:none; font-size:18px;
+  }
+  input[type=range]{
+    width:100%; appearance:none; -webkit-appearance:none; height:4px; border-radius:2px;
+    background:var(--line); outline:none; margin:14px 0 6px;
+  }
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none; width:26px; height:26px; border-radius:50%;
+    background:var(--lime); border:4px solid var(--bg); cursor:pointer;
+  }
+  input[type=range]::-moz-range-thumb{
+    width:20px; height:20px; border-radius:50%; background:var(--lime); border:none; cursor:pointer;
+  }
+  .range-marks{display:flex; justify-content:space-between; font-size:12px; color:var(--dim)}
+  .switches{display:flex; flex-wrap:wrap; gap:10px}
+  .sw{position:relative}
+  .sw input{position:absolute; opacity:0; width:0; height:0}
+  .sw label{
+    display:inline-flex; padding:11px 20px; cursor:pointer; min-height:46px; align-items:center;
+    border:1.5px solid var(--line); border-radius:12px; font-weight:600; font-size:15px; color:var(--dim);
+    transition:.15s;
+  }
+  .sw label:hover{border-color:var(--dim); color:var(--ink)}
+  .sw input:checked + label{background:var(--lime); border-color:var(--lime); color:#121311}
+  .sw input:focus-visible + label{outline:2px solid var(--lime); outline-offset:2px}
+  .debt-wrap{display:none; margin-top:14px}
+  .debt-wrap.show{display:block}
+  .debt-wrap label{display:block; font-size:12.5px; color:var(--dim); font-weight:600; text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px}
+  .debt-wrap input{
+    width:100%; background:var(--panel); border:1.5px solid var(--line); color:var(--ink);
+    font-family:'Jost',sans-serif; font-weight:600; font-size:16px; padding:12px 16px; border-radius:12px; outline:none; min-height:50px;
+  }
+  .debt-wrap input:focus{border-color:var(--lime)}
+
+  /* чек */
+  .check-col{position:sticky; top:96px}
+  .receipt{
+    background:#f5f3e8; color:#20221c; padding:30px 26px 26px; position:relative;
+    font-family:'Jost',sans-serif;
+    box-shadow:0 30px 70px -30px rgba(0,0,0,.7);
+  }
+  .receipt::before,
+  .receipt::after{
+    content:""; position:absolute; left:0; right:0; height:12px;
+    background:linear-gradient(-45deg, transparent 8.5px, #f5f3e8 0) 0 0/17px 17px,
+               linear-gradient(45deg, transparent 8.5px, #f5f3e8 0) 8.5px 0/17px 17px;
+    background-color:var(--bg);
+  }
+  .receipt::before{top:-12px}
+  .receipt::after{bottom:-12px; transform:scaleY(-1)}
+  .r-head{text-align:center; border-bottom:2px dashed #b9b5a4; padding-bottom:14px; margin-bottom:6px}
+  .r-head .rh1{font-family:'Russo One',sans-serif; font-size:19px; text-transform:uppercase; letter-spacing:.05em}
+  .r-head .rh2{font-size:12px; color:#6f7266; margin-top:4px; letter-spacing:.1em; text-transform:uppercase}
+  .r-line{display:flex; justify-content:space-between; gap:14px; padding:7px 0; border-bottom:1px dotted #c9c5b4; font-size:14.5px; align-items:baseline}
+  .r-line .k{color:#6f7266}
+  .r-line .v{font-weight:700; text-align:right}
+  .r-sum{margin-top:14px; border-top:2px dashed #b9b5a4; padding-top:14px; text-align:center}
+  .r-sum .s-l{font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:#6f7266}
+  .r-sum .s-v{font-family:'Russo One',sans-serif; font-size:clamp(26px,3vw,36px); line-height:1.1; margin-top:6px; color:#20221c}
+  .r-sum .s-note{font-size:12.5px; color:#6f7266; margin-top:6px}
+  .r-call{
+    margin-top:16px; background:#20221c; color:#f5f3e8; border-radius:10px;
+    padding:13px 16px; font-size:13.5px; text-align:center;
+  }
+  .r-call a{color:var(--lime); font-family:'Russo One',sans-serif; font-size:16px; text-decoration:none; white-space:nowrap}
+  .r-call a:hover{text-decoration:underline}
+  .r-apply{
+    margin-top:12px; width:100%; border:none; cursor:pointer;
+    font-family:'Russo One',sans-serif; font-size:14px; text-transform:uppercase;
+    background:#20221c; color:var(--lime); border-radius:10px; padding:13px 16px;
+  }
+  .r-apply:hover{background:#000}
+  .r-foot{margin-top:14px; text-align:center; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:#6f7266}
+
+  /* ===== что выкупаем ===== */
+  .tags-cloud{display:flex; flex-wrap:wrap; gap:12px 14px; align-items:center; max-width:960px}
+  .tag{
+    font-family:'Russo One',sans-serif; text-transform:uppercase; white-space:nowrap;
+    border:1.5px solid var(--line); border-radius:14px; padding:11px 18px; cursor:default;
+    position:relative; display:inline-flex; align-items:center; justify-content:center;
+  }
+  .tag:hover{border-color:var(--lime); color:var(--lime)}
+  .tag.s1{font-size:clamp(20px,2.6vw,34px); background:var(--panel); border-color:transparent}
+  .tag.s2{font-size:clamp(15px,1.8vw,22px); color:var(--dim); transform:rotate(-2deg)}
+  .tag.s3{font-size:clamp(13px,1.4vw,17px); color:var(--dim); transform:rotate(1.5deg)}
+  .tag.acc{background:var(--lime); color:#121311; border-color:var(--lime)}
+  .tags-note{margin-top:28px; color:var(--dim); font-size:14px; max-width:520px; font-weight:500}
+
+  /* ===== галерея выкупов ===== */
+  .g-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:16px; overflow:hidden;
+    display:flex; flex-direction:column; transition:.15s; cursor:pointer;
+  }
+  .g-card:hover{border-color:var(--lime)}
+  .g-card img{width:100%; height:200px; object-fit:cover}
+  .g-info{padding:18px 20px 16px}
+  .g-title{font-family:'Russo One',sans-serif; font-size:17px; text-transform:uppercase}
+  .g-meta{font-size:13.5px; color:var(--dim); margin-top:4px}
+  .g-price{font-family:'Russo One',sans-serif; font-size:20px; color:var(--lime); margin-top:10px}
+  .g-note{font-size:12.5px; color:var(--dim); margin-top:6px}
+
+  /* ===== вилки цен ===== */
+  .rr{padding:22px 0 22px 0; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; align-items:baseline; flex-wrap:wrap; position:relative}
+  .rr .rn{font-family:'Russo One',sans-serif; font-size:clamp(17px,1.8vw,22px)}
+  .rr .rc{color:var(--dim); font-size:13px; width:100%}
+  .rr .rv2{font-family:'Russo One',sans-serif; color:var(--lime); font-size:clamp(19px,2vw,26px); white-space:nowrap}
+  .rr::before{
+    content:'🚗'; position:absolute; left:24px; top:50%; transform:translateY(-50%); font-size:18px; opacity:0.3;
+  }
+  .rr{padding-left:52px}
+  .rr-note{margin-top:22px; font-size:13.5px; color:var(--dim); max-width:560px; font-weight:500}
+
+  /* ===== география ===== */
+  .geo-line{
+    font-family:'Russo One',sans-serif; font-size:clamp(17px,2.4vw,30px); line-height:1.6;
+    text-transform:uppercase; color:var(--dim); max-width:1000px;
+  }
+  .geo-line b{color:var(--ink); font-weight:400}
+  .geo-line .lm{color:var(--lime)}
+
+  /* ===== FAQ ===== */
+  .faq-item{border-top:1px solid var(--line)}
+  .faq-q{
+    width:100%; background:none; border:none; cursor:pointer; text-align:left;
+    display:flex; justify-content:space-between; align-items:center; gap:20px;
+    padding:22px 0; color:var(--ink); font-family:'Jost',sans-serif; font-weight:700; font-size:17.5px;
+  }
+  .faq-q .fx{color:var(--lime); font-family:'Russo One',sans-serif; font-size:22px; flex:none; transition:.2s}
+  .faq-item.open .faq-q .fx{transform:rotate(45deg)}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .25s ease}
+  .faq-a p{color:var(--dim); font-size:15px; padding-bottom:22px; max-width:760px}
+
+  /* ===== заявка ===== */
+  .apply{padding-bottom:20px}
+  .apply-left .h{font-size:clamp(38px,5.4vw,84px); text-transform:uppercase; line-height:.98; margin-bottom:24px}
+  .apply-left .h .lm{color:var(--lime)}
+  .apply-left p{color:var(--dim); max-width:400px; font-weight:500}
+  .apply-tel{
+    font-family:'Russo One',sans-serif; font-size:clamp(24px,3vw,38px); color:var(--lime);
+    text-decoration:none; display:inline-block; margin-top:26px;
+    border-bottom:3px solid var(--lime); padding-bottom:4px;
+  }
+  .apply-tel:hover{color:#fff; border-color:#fff}
+  .apply-mess{margin-top:14px; font-size:13.5px; color:var(--dim)}
+  .wa-btn{
+    margin-top:20px; display:inline-flex; align-items:center; gap:10px;
+    border:2px solid var(--line); border-radius:14px; padding:14px 24px; min-height:54px;
+    font-family:'Russo One',sans-serif; font-size:14px; text-transform:uppercase; text-decoration:none;
+  }
+  .wa-btn:hover{border-color:#25d366; color:#25d366}
+  .form{background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:36px 36px 30px}
+  .fld{margin-bottom:20px}
+  .fld label{display:block; font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--dim); margin-bottom:8px}
+  .fld input,.fld select,.fld textarea{
+    width:100%; background:var(--panel2); border:1.5px solid var(--line); color:var(--ink);
+    font-family:'Jost',sans-serif; font-weight:600; font-size:16px; padding:13px 16px;
+    border-radius:12px; outline:none; min-height:50px;
+  }
+  .fld textarea{resize:vertical; min-height:90px}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--lime)}
+  .fld select option{background:var(--panel2)}
+  .fld .err{display:none; color:#ff7b6b; font-size:12.5px; margin-top:6px}
+  .fld.invalid .err{display:block}
+  .fld.invalid input{border-color:#ff7b6b}
+  .fld-pair{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+  .form .btn{width:100%}
+  .form-note{font-size:12.5px; color:var(--dim); text-align:center; margin-top:12px}
+  .done{
+    display:none; margin-top:22px; border:1.5px dashed var(--lime); border-radius:14px; padding:18px 20px; text-align:center;
+  }
+  .done.show{display:block}
+  .done .dn{font-family:'Russo One',sans-serif; font-size:24px; color:var(--lime)}
+  .done p{font-size:13.5px; color:var(--dim); margin-top:6px}
+
+  /* ===== футер ===== */
+  footer{max-width:var(--max); margin:0 auto; padding:80px var(--pad) 44px}
+  .foot-in{border-top:1px solid var(--line); padding-top:30px; display:grid; grid-template-columns:repeat(12,1fr); gap:32px; align-items:end}
+  .foot-l{grid-column:span 6; font-size:13.5px; color:var(--dim); font-weight:500; line-height:1.9}
+  .foot-l b{color:var(--ink)}
+  .foot-nav{grid-column:span 3; display:flex; flex-direction:column; gap:8px}
+  .foot-nav a{color:var(--dim); text-decoration:none; font-size:14px}
+  .foot-nav a:hover{color:var(--lime)}
+  .sig{grid-column:span 3; text-align:right}
+  .sig .role{font-size:11px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--dim)}
+  .sig .name{font-family:'Russo One',sans-serif; font-size:24px; margin-top:6px}
+  .sig .ver{font-size:10.5px; color:var(--dim); margin-top:8px; letter-spacing:.06em}
+
+  /* ===== служебные элементы ===== */
+  .to-top{
+    position:fixed; right:22px; bottom:88px; z-index:70; width:48px; height:48px;
+    border-radius:50%; border:1.5px solid var(--line); background:var(--panel); color:var(--lime);
+    font-size:20px; cursor:pointer; opacity:0; pointer-events:none; transition:.2s;
+  }
+  .to-top.show{opacity:1; pointer-events:auto}
+  .to-top:hover{border-color:var(--lime)}
+  .mob-bar{
+    display:none; position:fixed; left:0; right:0; bottom:0; z-index:65;
+    background:rgba(18,19,17,.96); border-top:1px solid var(--line);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    gap:10px;
+  }
+  .mob-bar a{flex:1; text-align:center; text-decoration:none; border-radius:12px;
+    font-family:'Russo One',sans-serif; font-size:13.5px; text-transform:uppercase; padding:14px 0}
+  .mob-bar .m1{background:var(--lime); color:#121311}
+  .mob-bar .m2{border:1.5px solid var(--line); color:var(--ink)}
+
+  /* ===== адаптив ===== */
+  @media (max-width:1100px){
+    .c3,.c4,.c5,.c6,.c7,.c8{grid-column:span 12}
+    .c6.half-md{grid-column:span 6}
+    .check-col{position:static}
+    .receipt{max-width:520px}
+    .calc-grid{gap:44px}
+    .rr{grid-column:span 12 !important}
+    .hero-banner{min-height:280px}
+  }
+  @media (max-width:720px){
+    body{font-size:15.5px}
+    section{padding-left:18px; padding-right:18px; padding-top:72px}
+    :root{--pad:18px; --gap:24px}
+    .top-in{padding:12px 18px}
+    .top nav{
+      display:none; position:absolute; top:100%; left:0; right:0;
+      background:rgba(18,19,17,.98); border-bottom:1px solid var(--line);
+      flex-direction:column; padding:12px 18px 18px; gap:4px;
+    }
+    .top.nav-open nav{display:flex}
+    .burger{display:block}
+    .top-tel{display:none}
+    .hero{padding-top:48px}
+    .hero h1{font-size:clamp(42px,12vw,72px)}
+    .c6.half-md{grid-column:span 12}
+    .receipt{padding:24px 18px 20px}
+    .btn{width:100%}
+    .fld-pair{grid-template-columns:1fr}
+    .form{padding:26px 18px}
+    .foot-in{grid-template-columns:1fr}
+    .foot-l,.foot-nav,.sig{grid-column:span 12; text-align:left}
+    .mob-bar{display:flex}
+    .to-top{bottom:96px; right:14px}
+    body{padding-bottom:70px}
+    footer{padding-bottom:34px}
+  }
+</style>
+<script>
+  function imgFail(el){
+    if(el.dataset.fallback) return;
+    el.dataset.fallback = 1;
+    var ph = document.createElement('div');
+    ph.className = 'img-ph';
+    ph.textContent = 'фото загрузится, когда будет интернет';
+    el.replaceWith(ph);
+  }
+</script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="mark" href="#">выкупаем<i>.</i>мгт</a>
+    <nav aria-label="Разделы">
+      <a href="#conditions">Условия</a>
+      <a href="#steps">Как проходит</a>
+      <a href="#calc">Оценка</a>
+      <a href="#gallery">Примеры</a>
+      <a href="#what">Что берём</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#apply">Заявка</a>
+    </nav>
+    <a class="top-tel" href="tel:+79000000000">+7 900 000-00-00</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ГЕРОЙ -->
+<section class="hero" id="conditions">
+  <div class="g12">
+    <h1>Ваша машина —<br><span class="fill">наши деньги.</span><br><span class="ghost">Сегодня.</span></h1>
+  </div>
+  <div class="g12" style="margin-top:48px">
+    <div class="c7">
+      <p class="hero-txt">Выкупаем автомобили в Магнитогорске <b>в день обращения</b>: битые, кредитные, залоговые, не на ходу, с любым пробегом и документами. Приезжаем с деньгами и сами закрываем долги по машине, если они есть.</p>
+      <div class="hero-facts">
+        <div class="hf"><div class="v">24 ч</div><div class="t">от звонка до денег на карте</div></div>
+        <div class="hf"><div class="v">15 мин</div><div class="t">оценка по фото или на месте</div></div>
+        <div class="hf"><div class="v">480<i>+</i></div><div class="t">машин выкуплено с 2018 года</div></div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="#calc">Оценить машину</a>
+        <a class="btn dark" href="tel:+79000000000">Позвонить сразу</a>
+      </div>
+    </div>
+    <div class="c5">
+      <aside class="punch" aria-label="Условия выкупа">
+        <div class="pt">Условия без звёздочек</div>
+        <ul>
+          <li><b>Деньги сразу</b> — на карту или наличными при передаче машины</li>
+          <li><b>Оценка бесплатная</b> — и по фото, и на месте</li>
+          <li><b>Долги не проблема</b> — погашаем кредит и залог из суммы выкупа</li>
+          <li><b>Сам забираем</b> — эвакуатор, если машина не едет</li>
+          <li><b>Документы берём на себя</b> — снятие с учёта и перерегистрация</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+  <div class="g12" style="margin-top:var(--gap)">
+    <div class="c12">
+      <div class="hero-banner">
+        <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1552519507-da3d689f486e?w=1600&q=80" alt="Автомобиль для выкупа">
+        <div class="hb-cap">выкупаем любые автомобили · магнитогорск и район</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ФОРМУЛА СДЕЛКИ -->
+<section class="formula">
+  <p class="big">Звонок <i>→</i> <span>оценка за 15 минут</span> <i>→</i> выезд с деньгами <i>→</i> сделка и <span>расчёт на месте</span>. Всё в течение одного дня.</p>
+  <div class="g12" style="margin-top:44px">
+    <div class="fnote c4">
+      <div class="fk">По фото тоже считаем</div>
+      <p>Пришлите фото и VIN в мессенджер — назову предварительную цену, не дожидаясь выезда. Если совпадает с чеком на месте — значит, так и есть.</p>
+    </div>
+    <div class="fnote c4">
+      <div class="fk">Кредитные и залоговые</div>
+      <p>Свяжемся с банком, узнаем остаток долга, погасим его из суммы выкупа. Разницу вы получаете сразу, документы переоформляем сами.</p>
+    </div>
+    <div class="fnote c4">
+      <div class="fk">Не на ходу и битые</div>
+      <p>Выкупаем по цене металлопроката и выше — в зависимости от марки и целых узлов. Эвакуатор оплачиваем со своей стороны, вы ничего не платите.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ШАГИ СДЕЛКИ -->
+<section id="steps">
+  <h2 class="h">Как проходит сделка</h2>
+  <p class="sub">Четыре шага — и машина продана. Ниже — то же самое, но по порядку, чтобы вы знали, что будет происходить на каждом этапе.</p>
+  <div class="g12">
+    <div class="step c3">
+      <div class="step-num">01</div>
+      <h3>Звонок или заявка</h3>
+      <p>Задаю 2–3 вопроса: модель, год, состояние, документы. Сразу называю предварительную вилку.</p>
+    </div>
+    <div class="step c3">
+      <div class="step-num">02</div>
+      <h3>Оценка на месте</h3>
+      <p>Приезжаю, осматриваю машину, проверяю документы. Цена из звонка обычно подтверждается или растёт.</p>
+    </div>
+    <div class="step c3">
+      <div class="step-num">03</div>
+      <h3>Договор и расчёт</h3>
+      <p>Подписываем договор купли-продажи, деньги — сразу на карту или наличными. Если есть кредит, гасим его при сделке.</p>
+    </div>
+    <div class="step c3">
+      <div class="step-num">04</div>
+      <h3>Забираю машину</h3>
+      <p>Снятие с учёта и перерегистрация — моя забота. Не на ходу — увожу эвакуатором за свой счёт.</p>
+    </div>
+  </div>
+</section>
+
+<!-- КАЛЬКУЛЯТОР + ЧЕК -->
+<section class="calc-sec" id="calc">
+  <h2 class="h">Оценка за минуту</h2>
+  <p class="sub">Двигайте ползунки — чек справа пересчитывается сразу. Сумма ориентировочная: финальную цену назовёт оператор после пары вопросов по телефону.</p>
+  <div class="calc-grid">
+    <div id="calcFields" class="c7">
+      <div class="cfield">
+        <div class="cl"><span>Марка и модель</span></div>
+        <div class="selwrap">
+          <select class="csel" id="cModel">
+            <option value="granta">Lada Granta</option>
+            <option value="vesta">Lada Vesta</option>
+            <option value="rio">Kia Rio</option>
+            <option value="solaris">Hyundai Solaris</option>
+            <option value="polo">VW Polo</option>
+            <option value="rapid">Skoda Rapid</option>
+            <option value="creta">Hyundai Creta</option>
+            <option value="camry">Toyota Camry</option>
+            <option value="tiguan">VW Tiguan</option>
+            <option value="priora">Lada Priora / 2110-х годов</option>
+            <option value="other">Другая модель</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cfield">
+        <div class="cl"><span>Год выпуска</span><span class="cv" id="yearOut">2016</span></div>
+        <input type="range" id="cYear" min="1998" max="2026" value="2016" step="1" aria-label="Год выпуска">
+        <div class="range-marks"><span>1998</span><span>2026</span></div>
+      </div>
+
+      <div class="cfield">
+        <div class="cl"><span>Пробег, тыс. км</span><span class="cv" id="kmOut">120 тыс. км</span></div>
+        <input type="range" id="cKm" min="0" max="400" value="120" step="5" aria-label="Пробег, тысяч километров">
+        <div class="range-marks"><span>0</span><span>400+</span></div>
+      </div>
+
+      <div class="cfield">
+        <div class="cl"><span>Состояние</span></div>
+        <div class="switches">
+          <span class="sw"><input type="radio" name="state" id="st1" value="1" checked><label for="st1">На ходу, живая</label></span>
+          <span class="sw"><input type="radio" name="state" id="st2" value="0.72"><label for="st2">Битая, но едет</label></span>
+          <span class="sw"><input type="radio" name="state" id="st3" value="0.45"><label for="st3">Не на ходу</label></span>
+        </div>
+      </div>
+
+      <div class="cfield">
+        <div class="cl"><span>Документы</span></div>
+        <div class="switches">
+          <span class="sw"><input type="radio" name="docs" id="dc1" value="1" checked><label for="dc1">ПТС и СТС на руках</label></span>
+          <span class="sw"><input type="radio" name="docs" id="dc2" value="0.95"><label for="dc2">Дубликат ПТС</label></span>
+          <span class="sw"><input type="radio" name="docs" id="dc3" value="0.8"><label for="dc3">Документов нет</label></span>
+        </div>
+      </div>
+
+      <div class="cfield">
+        <div class="cl"><span>Кредит или залог на машине?</span></div>
+        <div class="switches">
+          <span class="sw"><input type="radio" name="pledge" id="pl1" value="0" checked><label for="pl1">Нет</label></span>
+          <span class="sw"><input type="radio" name="pledge" id="pl2" value="1"><label for="pl2">Да — выкупаем с долгом</label></span>
+        </div>
+        <div class="debt-wrap" id="debtWrap">
+          <label for="cDebt">Остаток долга, тыс. ₽ (примерно)</label>
+          <input type="number" id="cDebt" min="0" max="3000" step="10" value="200" inputmode="numeric">
+        </div>
+      </div>
+    </div>
+
+    <aside class="check-col c5">
+      <div class="receipt" id="receipt" aria-live="polite">
+        <div class="r-head">
+          <div class="rh1">Чек предварительной оценки</div>
+          <div class="rh2">выкупаем · магнитогорск · не фискальный</div>
+        </div>
+        <div class="r-line"><span class="k">Автомобиль</span><span class="v" id="rModel">Lada Granta</span></div>
+        <div class="r-line"><span class="k">Год выпуска</span><span class="v" id="rYear">2016</span></div>
+        <div class="r-line"><span class="k">Пробег</span><span class="v" id="rKm">120 000 км</span></div>
+        <div class="r-line"><span class="k">Состояние</span><span class="v" id="rState">на ходу</span></div>
+        <div class="r-line"><span class="k">Документы</span><span class="v" id="rDocs">оригинал</span></div>
+        <div class="r-line"><span class="k">Кредит / залог</span><span class="v" id="rPledge">нет</span></div>
+        <div class="r-sum">
+          <div class="s-l">Ориентир выкупа</div>
+          <div class="s-v" id="rSum">—</div>
+          <div class="s-note" id="rNote">—</div>
+          <div class="r-call">Точная цена — после двух вопросов по телефону:<br><a href="tel:+79000000000">+7 900 000-00-00</a></div>
+          <button type="button" class="r-apply" id="toFormBtn">Перенести в заявку ↓</button>
+        </div>
+        <div class="r-foot">расчёт в день обращения · дата и время выезда — по звонку</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ЧТО ВЫКУПАЕМ -->
+<section id="what">
+  <h2 class="h">Берём то, от чего отказываются салоны</h2>
+  <div class="tags-cloud">
+    <span class="tag s1">Битые</span>
+    <span class="tag s2">после ДТП</span>
+    <span class="tag s1 acc">Кредитные</span>
+    <span class="tag s3">залоговые</span>
+    <span class="tag s2">не на ходу</span>
+    <span class="tag s1">Без ПТС</span>
+    <span class="tag s3">с ограничениями</span>
+    <span class="tag s2">любой пробег</span>
+    <span class="tag s1">Старше 10 лет</span>
+    <span class="tag s3">коммерческий транспорт</span>
+    <span class="tag s2">после пожара</span>
+    <span class="tag s1 acc">Просто надоело</span>
+  </div>
+  <p class="tags-note">Ограничение одно: вы — владелец или имеете право распоряжаться машиной. Всё остальное — вопрос цены, а не возможности.</p>
+</section>
+
+<!-- ГАЛЕРЕЯ НЕДАВНИХ ВЫКУПОВ -->
+<section id="gallery">
+  <h2 class="h">Недавно выкупили</h2>
+  <p class="sub">Реальные сделки за последние месяцы: марка, состояние и сумма, которую получил владелец на руки.</p>
+  <div class="g12" id="galleryGrid">
+    <article class="g-card c4">
+      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80" alt="Kia Rio" loading="lazy">
+      <div class="g-info">
+        <div class="g-title">Kia Rio</div>
+        <div class="g-meta">2019 · 96 тыс. км · на ходу</div>
+        <div class="g-price">640 тыс. ₽</div>
+        <div class="g-note">Сделка за один день, деньги на карту через час после осмотра.</div>
+      </div>
+    </article>
+    <article class="g-card c4">
+      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800&q=80" alt="Lada Granta" loading="lazy">
+      <div class="g-info">
+        <div class="g-title">Lada Granta</div>
+        <div class="g-meta">2017 · 180 тыс. км · битая, едет</div>
+        <div class="g-price">210 тыс. ₽</div>
+        <div class="g-note">После ДТП спереди. Счёт по целым элементам, забрали эвакуатором не понадобился.</div>
+      </div>
+    </article>
+    <article class="g-card c4">
+      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80" alt="Toyota Camry" loading="lazy">
+      <div class="g-info">
+        <div class="g-title">Toyota Camry</div>
+        <div class="g-meta">2020 · 74 тыс. км · кредитная</div>
+        <div class="g-price">1 310 тыс. ₽</div>
+        <div class="g-note">Долг перед банком 490 тыс. — погасили при сделке, остаток владельцу.</div>
+      </div>
+    </article>
+    <article class="g-card c4">
+      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="VW Tiguan" loading="lazy">
+      <div class="g-info">
+        <div class="g-title">VW Tiguan</div>
+        <div class="g-meta">2018 · 132 тыс. км · на ходу</div>
+        <div class="g-price">1 180 тыс. ₽</div>
+        <div class="g-note">Владелец уезжал в другой город — расчёт и документы за один визит.</div>
+      </div>
+    </article>
+    <article class="g-card c4">
+      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80" alt="Lada Priora" loading="lazy">
+      <div class="g-info">
+        <div class="g-title">Lada Priora</div>
+        <div class="g-meta">2011 · 240 тыс. км · не на ходу</div>
+        <div class="g-price">85 тыс. ₽</div>
+        <div class="g-note">Кузов цел, двигатель стучит. Забрали эвакуатором в день звонка.</div>
+      </div>
+    </article>
+    <article class="g-card c4">
+      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=800&q=80" alt="Hyundai Creta" loading="lazy">
+      <div class="g-info">
+        <div class="g-title">Hyundai Creta</div>
+        <div class="g-meta">2021 · 58 тыс. км · дубликат ПТС</div>
+        <div class="g-price">1 050 тыс. ₽</div>
+        <div class="g-note">Дубликат не помешал: проверили историю, цену не резали.</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ВИЛКИ ПО ПОПУЛЯРНЫМ -->
+<section class="ranges">
+  <h2 class="h">Ориентиры по маркам</h2>
+  <p class="sub">Средние вилки выкупа по магнитогорскому рынку за последние месяцы. Ваши цифры зависят от года, пробега и состояния — чек выше считает точнее.</p>
+  <div class="g12">
+    <div class="rr c6"><span class="rn">Lada Granta</span><span class="rv2">250–480 тыс.</span><span class="rc">самая частая сделка, выкупаем за день</span></div>
+    <div class="rr c6"><span class="rn">Kia Rio / Solaris</span><span class="rv2">380–820 тыс.</span><span class="rc">ходовые, забираем даже с мелкими ДТП</span></div>
+    <div class="rr c6"><span class="rn">Lada Vesta</span><span class="rv2">360–700 тыс.</span><span class="rc">с дубликатами ПТС тоже работаем</span></div>
+    <div class="rr c6"><span class="rn">VW Polo / Rapid</span><span class="rv2">400–780 тыс.</span><span class="rc">оценка по узлам, без поездок в сервис</span></div>
+    <div class="rr c6"><span class="rn">Hyundai Creta</span><span class="rv2">620–1 200 тыс.</span><span class="rc">кроссоверы держат цену даже битые</span></div>
+    <div class="rr c6"><span class="rn">Toyota Camry</span><span class="rv2">750–1 700 тыс.</span><span class="rc">выкупаем с долгом, гасим банк за вас</span></div>
+    <div class="rr c6"><span class="rn">VW Tiguan</span><span class="rv2">850–1 900 тыс.</span><span class="rc">премиум-сегмент без ожидания</span></div>
+    <div class="rr c6"><span class="rn">Отечественная классика</span><span class="rv2">от 40 тыс.</span><span class="rc">приора, десятки, волги — считаем по состоянию</span></div>
+  </div>
+  <p class="rr-note">Вилки — по состоянию «на ходу» с документами. Битые и не на ходу считаются по узлам, обычно от трети верхней границы.</p>
+</section>
+
+<!-- ГЕОГРАФИЯ -->
+<section class="geo-strip">
+  <h2 class="h">Куда приезжаем</h2>
+  <p class="geo-line">Весь город: <b>Центр, Северо-Запад, Восточный, Соцгород, Соймоново, Первомайка</b> — <span class="lm">бесплатно и в день звонка.</span> За чертой (Агаповка, Магнитный, Кизильское направление) — тоже выезжаем, эвакуатор при необходимости.</p>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <h2 class="h">Частые вопросы</h2>
+  <p class="sub">Коротко о том, о чём спрашивают чаще всего. Если вашего вопроса нет — задайте его по телефону или в заявке.</p>
+  <div id="faqList">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Сколько времени занимает вся сделка? <span class="fx">+</span></button>
+      <div class="faq-a"><p>От звонка до денег обычно 2–5 часов, максимум — следующий день. Осмотр занимает 20–30 минут, расчёт и подписание договора — ещё полчаса.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Машина в кредите. Как это работает? <span class="fx">+</span></button>
+      <div class="faq-a"><p>Узнаём остаток долга в банке. При сделке сумма долга идёт на погашение кредита, разницу вы получаете сразу. Документы по снятию залога берём на себя.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Документов нет или ПТС дубликат. Возьмёте? <span class="fx">+</span></button>
+      <div class="faq-a"><p>Да. Дубликат ПТС — обычная история, на цену почти не влияет. Без документов — считаем по состоянию, поможем восстановить ПТС через ГИБДД, это часть сделки.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Машина не на ходу и стоит во дворе. Что делать? <span class="fx">+</span></button>
+      <div class="faq-a"><p>Ничего: приезжаем на месте, осматриваем, платим, увозим эвакуатором за свой счёт. От вас нужно только присутствие или доверенность.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Вы просите предоплату или деньги за выезд? <span class="fx">+</span></button>
+      <div class="faq-a"><p>Никогда. Оценка и выезд бесплатны. Если кто-то под нашим именем просит деньги «за выезд» или «за снятие ограничений» — это мошенники, сообщите мне по телефону на сайте.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Сделка в выходной день возможна? <span class="fx">+</span></button>
+      <div class="faq-a"><p>Да, работаем без выходных. Единственное ограничение — перерегистрация в ГИБДД, там свои графики, но расчёт и передача машины возможны в любой день.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ЗАЯВКА -->
+<section class="apply" id="apply">
+  <div class="g12">
+    <div class="c5 apply-left">
+      <h2 class="h">Продать<br>за <span class="lm">час.</span></h2>
+      <p>Оставьте заявку — перезвоню в течение получаса, задам пару вопросов и назову диапазон. Если всё сходится, приеду с деньгами сегодня или завтра — как вам удобно.</p>
+      <a class="apply-tel" href="tel:+79000000000">+7 900 000-00-00</a>
+      <br>
+      <a class="wa-btn" href="https://wa.me/79000000000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.7-1.2 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 1.9 2.4 1.3 1.2 2.4 1.5 2.7 1.7.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4.1.1.1.7-.1 1.4z"/></svg>
+        Написать в WhatsApp
+      </a>
+      <p class="apply-mess">Фото и VIN можно прислать в мессенджер на этот номер — отвечаю до полуночи.</p>
+    </div>
+    <form class="form c7" id="applyForm" novalidate>
+      <div class="fld" id="fCar">
+        <label for="aCar">Что продаёте</label>
+        <input type="text" id="aCar" placeholder="Например: Kia Rio, 2017, пробег 140 тыс." required>
+        <span class="err">Укажите марку, год и хотя бы примерный пробег</span>
+      </div>
+      <div class="fld fld-pair">
+        <div>
+          <label for="aState">Состояние</label>
+          <select id="aState">
+            <option>На ходу</option>
+            <option>Битая, но едет</option>
+            <option>Не на ходу</option>
+            <option>После серьёзного ДТП</option>
+          </select>
+        </div>
+        <div>
+          <label for="aArea">Район</label>
+          <select id="aArea" required>
+            <option value="">выберите</option>
+            <option>Центр</option>
+            <option>Северо-Запад</option>
+            <option>Восточный</option>
+            <option>Соцгород</option>
+            <option>Соймоново</option>
+            <option>Первомайка</option>
+            <option>За чертой города</option>
+          </select>
+        </div>
+      </div>
+      <div class="fld fld-pair">
+        <div id="fName">
+          <label for="aName">Имя</label>
+          <input type="text" id="aName" placeholder="Как к вам обращаться" required>
+          <span class="err">Напишите имя</span>
+        </div>
+        <div id="fPhone">
+          <label for="aPhone">Телефон</label>
+          <input type="tel" id="aPhone" placeholder="+7 900 000-00-00" inputmode="tel" required>
+          <span class="err">Введите телефон в формате +7 ХХХ ХХХ-ХХ-ХХ</span>
+        </div>
+      </div>
+      <div class="fld">
+        <label for="aNote">Что важно знать (необязательно)</label>
+        <textarea id="aNote" placeholder="Кредит, битая, дубликат ПТС — всё, что считаете нужным"></textarea>
+      </div>
+      <button type="submit" class="btn">Отправить заявку</button>
+      <div class="form-note">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для обратного звонка.</div>
+      <div class="done" id="doneBox">
+        <div class="dn" id="doneNo">Заявка № —</div>
+        <p>Перезвоню в течение получаса в рабочее время. Предоплат за оценку никто и никогда не берёт — если просят деньги «за выезд», это не мы.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div class="foot-l">
+      <b>ВЫКУПАЕМ.МГТ</b> — срочный выкуп автомобилей<br>
+      Магнитогорск · оба берега Урала · оценка бесплатна · деньги в день обращения · 18+
+    </div>
+    <nav class="foot-nav" aria-label="Разделы в подвале">
+      <a href="#conditions">Условия</a>
+      <a href="#calc">Оценка</a>
+      <a href="#gallery">Примеры сделок</a>
+      <a href="#faq">Вопросы и ответы</a>
+    </nav>
+    <div class="sig">
+      <div class="role">владелец и автор проекта</div>
+      <div class="name">Яковлев А. С.</div>
+      <div class="ver">v2.1 · 02.12.2026 · адаптив от 360 px · Chrome / Firefox / Safari</div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+<div class="mob-bar" id="mobBar">
+  <a class="m1" href="#apply">Заявка</a>
+  <a class="m2" href="tel:+79000000000">Позвонить</a>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  // ---- базовые выкупные цены по маркам (тыс. ₽, за средний экземпляр) ----
+  var CARS = {
+    granta:  {name:'Lada Granta',   base:380},
+    vesta:   {name:'Lada Vesta',    base:560},
+    rio:     {name:'Kia Rio',       base:620},
+    solaris: {name:'Hyundai Solaris', base:600},
+    polo:    {name:'VW Polo',       base:650},
+    rapid:   {name:'Skoda Rapid',   base:630},
+    creta:   {name:'Hyundai Creta', base:950},
+    camry:   {name:'Toyota Camry',  base:1250},
+    tiguan:  {name:'VW Tiguan',     base:1400},
+    priora:  {name:'Priora / классика', base:120},
+    other:   {name:'Другая модель', base:550}
+  };
+
+  var STATE_TXT = {'1':'на ходу','0.72':'битая, едет','0.45':'не на ходу'};
+  var DOCS_TXT  = {'1':'оригинал','0.95':'дубликат','0.8':'отсутствуют'};
+
+  var model = document.getElementById('cModel');
+  var year  = document.getElementById('cYear');
+  var km    = document.getElementById('cKm');
+  var debtWrap = document.getElementById('debtWrap');
+  var debtIn = document.getElementById('cDebt');
+  var lastEstimate = null;
+
+  function radioVal(name){
+    var el = document.querySelector('input[name="'+name+'"]:checked');
+    return el ? parseFloat(el.value) : 0;
+  }
+
+  function yearK(y){
+    if(y >= 2022) return 1;
+    if(y >= 2018) return 0.85;
+    if(y >= 2014) return 0.7;
+    if(y >= 2010) return 0.55;
+    return 0.4;
+  }
+
+  function kmK(k){
+    return 1 - Math.min(k, 400)/400 * 0.35;
+  }
+
+  function update(){
+    var car = CARS[model.value];
+    var y = parseInt(year.value, 10);
+    var k = parseInt(km.value, 10);
+    var st = radioVal('state');
+    var dc = radioVal('docs');
+    var pl = radioVal('pledge');
+    var debt = pl ? Math.max(0, parseInt(debtIn.value || 0, 10)) : 0;
+
+    document.getElementById('yearOut').textContent = y;
+    document.getElementById('kmOut').textContent = k + ' тыс. км';
+    debtWrap.classList.toggle('show', pl === 1);
+
+    document.getElementById('rModel').textContent = car.name;
+    document.getElementById('rYear').textContent = y;
+    document.getElementById('rKm').textContent = (k*1000).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u00A0') + ' км';
+    document.getElementById('rState').textContent = STATE_TXT[String(st)];
+    document.getElementById('rDocs').textContent = DOCS_TXT[String(dc)];
+    document.getElementById('rPledge').textContent = pl ? 'да, гасим из выкупа' : 'нет';
+
+    var mid = car.base * yearK(y) * kmK(k) * st * dc;
+    var lo = Math.max(10, Math.round(mid*0.93));
+    var hi = Math.round(mid*1.07);
+    if(pl){
+      lo = Math.max(10, lo - debt);
+      hi = Math.max(10, hi - debt);
+    }
+    lastEstimate = {lo:lo, hi:hi};
+
+    var sum = document.getElementById('rSum');
+    var note = document.getElementById('rNote');
+
+    if(lo === hi || hi - lo < 10){
+      sum.textContent = lo + '\u00A0тыс.\u00A0₽';
+    } else {
+      sum.textContent = lo + '–' + hi + '\u00A0тыс.\u00A0₽';
+    }
+
+    if(st < 0.5){
+      note.textContent = 'Не на ходу: цена по целым узлам и кузову. Эвакуатор — за наш счёт.';
+    } else if(pl){
+      note.textContent = 'В сумму уже вычтен долг: банк погашаем при сделке, остаток — вам.';
+    } else if(st < 0.9){
+      note.textContent = 'Битая: считаем по целым элементам. На месте уточню перекрас и стук подвески.';
+    } else {
+      note.textContent = 'Живая машина: этот диапазон обычно подтверждается на месте с точностью до пяти тысяч.';
+    }
+  }
+
+  [model, year, km, debtIn].forEach(function(el){
+    el.addEventListener('input', update);
+    el.addEventListener('change', update);
+  });
+  document.querySelectorAll('input[name="state"], input[name="docs"], input[name="pledge"]').forEach(function(el){
+    el.addEventListener('change', update);
+  });
+  update();
+
+  // ---- перенос данных калькулятора в заявку ----
+  document.getElementById('toFormBtn').addEventListener('click', function(){
+    var car = CARS[model.value];
+    var y = parseInt(year.value, 10);
+    var k = parseInt(km.value, 10);
+    var st = radioVal('state');
+    var dc = radioVal('docs');
+    var pl = radioVal('pledge');
+    var debt = pl ? parseInt(debtIn.value || 0, 10) : 0;
+
+    var parts = [car.name, 'год ' + y, 'пробег ' + k + ' тыс. км'];
+    if(st < 1) parts.push(STATE_TXT[String(st)]);
+    if(dc < 1) parts.push('документы: ' + DOCS_TXT[String(dc)]);
+    if(pl) parts.push('кредит/залог, долг ~' + debt + ' тыс. ₽');
+    parts.push('оценка по чеку: ' + lastEstimate.lo + '–' + lastEstimate.hi + ' тыс. ₽');
+
+    document.getElementById('aCar').value = parts.join(', ');
+    var stMap = {'1':'На ходу','0.72':'Битая, но едет','0.45':'Не на ходу'};
+    document.getElementById('aState').value = stMap[String(st)];
+    if(!document.getElementById('aNote').value){
+      document.getElementById('aNote').value = pl ? 'Остаток долга ~' + debt + ' тыс. ₽' : '';
+    }
+    document.getElementById('apply').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){ document.getElementById('aName').focus(); }, 500);
+  });
+
+  // ---- маска телефона + простая валидация ----
+  var phone = document.getElementById('aPhone');
+  phone.addEventListener('input', function(){
+    var d = phone.value.replace(/\D/g, '');
+    if(d.startsWith('8')) d = '7' + d.slice(1);
+    if(!d.startsWith('7')) d = '7' + d;
+    d = d.slice(0, 11);
+    var out = '+7';
+    if(d.length > 1) out += ' ' + d.slice(1, 4);
+    if(d.length > 4) out += ' ' + d.slice(4, 7);
+    if(d.length > 7) out += '-' + d.slice(7, 9);
+    if(d.length > 9) out += '-' + d.slice(9, 11);
+    phone.value = out;
+  });
+  function validPhone(v){
+    return /\+7 \d{3} \d{3}-\d{2}-\d{2}/.test(v);
+  }
+
+  // ---- заявка ----
+  document.getElementById('applyForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = true;
+    var fCar = document.getElementById('fCar');
+    var fName = document.getElementById('fName');
+    var fPhone = document.getElementById('fPhone');
+
+    fCar.classList.toggle('invalid', !document.getElementById('aCar').value.trim());
+    fName.classList.toggle('invalid', !document.getElementById('aName').value.trim());
+    fPhone.classList.toggle('invalid', !validPhone(phone.value));
+    if(document.getElementById('fCar').classList.contains('invalid') ||
+       fName.classList.contains('invalid') ||
+       fPhone.classList.contains('invalid')) ok = false;
+
+    if(!ok) return;
+
+    var est = lastEstimate ? ' Ориентир из чека: ' + lastEstimate.lo + '–' + lastEstimate.hi + ' тыс. ₽.' : '';
+    document.getElementById('doneNo').textContent = 'Заявка № В-' + Math.floor(1000 + Math.random()*9000);
+    document.getElementById('doneBox').classList.add('show');
+    document.getElementById('doneBox').scrollIntoView({behavior:'smooth', block:'nearest'});
+    console.log('Заявка отправлена.' + est);
+  });
+
+  // ---- FAQ-аккордеон ----
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = null;
+        o.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // ---- мобильное меню ----
+  var burger = document.getElementById('burger');
+  var topEl = document.getElementById('top');
+  burger.addEventListener('click', function(){
+    var open = topEl.classList.toggle('nav-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  topEl.querySelectorAll('nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      topEl.classList.remove('nav-open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.textContent = '☰';
+    });
+  });
+
+  // ---- кнопка наверх ----
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

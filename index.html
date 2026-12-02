@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Срочный выкуп автомобилей в Магнитогорске: битые, кредитные, залоговые, не на ходу. Оценка по чеку за минуту, деньги в день выезда. Яковлев А. С.">
-<meta name="theme-color" content="#121311">
+<meta name="description" content="Срочный выкуп автомобилей в Магнитогорске: битые, кредитные, залоговые, не на ходу. Оценка по чеку за минуту, деньги в день выезда.">
+<meta name="theme-color" content="#141414">
 <meta name="format-detection" content="telephone=no">
 <title>ВЫКУПАЕМ — срочный выкуп авто · Магнитогорск</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,14 +12,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#121311;
-    --panel:#1b1d19;
-    --panel2:#22251f;
-    --ink:#f1f2ea;
-    --dim:#9a9d92;
-    --line:#2e312a;
-    --lime:#c8f542;
-    --lime-d:#7f9c2a;
+    --bg:#141414;
+    --panel:#1d1d1d;
+    --panel2:#242424;
+    --ink:#f2f2f2;
+    --dim:#9d9d9d;
+    --line:#2f2f2f;
+    --lime:#00cc3a;
+    --lime-d:#008a27;
     --gap:32px;
     --pad:36px;
     --max:1440px;
@@ -31,7 +31,7 @@
     font-family:'Jost',sans-serif; font-size:16.5px; line-height:1.6;
     overflow-x:hidden;
   }
-  ::selection{background:var(--lime); color:#121311}
+  ::selection{background:var(--lime); color:#141414}
   a{color:inherit}
   .h{font-family:'Russo One',sans-serif; font-weight:400; letter-spacing:.01em}
   img,svg{max-width:100%; display:block}
@@ -41,6 +41,7 @@
 
   /* ===== ЕДИНАЯ 12-КОЛОНОЧНАЯ СЕТКА ===== */
   .g12{display:grid; grid-template-columns:repeat(12,1fr); gap:var(--gap)}
+  .g12>*{min-width:0; max-width:100%}
   .c3{grid-column:span 3}
   .c4{grid-column:span 4}
   .c5{grid-column:span 5}
@@ -52,7 +53,7 @@
   /* ===== шапка ===== */
   .top{
     position:sticky; top:0; z-index:60;
-    background:rgba(18,19,17,.94); backdrop-filter:blur(8px);
+    background:rgba(20,20,20,.94); backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
   .top-in{
@@ -70,7 +71,7 @@
   .top nav a:focus-visible{outline:2px solid var(--lime); outline-offset:2px}
   .top-tel{
     font-family:'Russo One',sans-serif; font-size:15px; text-decoration:none; white-space:nowrap;
-    background:var(--lime); color:#121311; padding:12px 22px; border-radius:12px; transition:.15s;
+    background:var(--lime); color:#141414; padding:12px 22px; border-radius:12px; transition:.15s;
   }
   .top-tel:hover{background:#fff}
   .burger{
@@ -93,11 +94,11 @@
   .hf .v{font-family:'Russo One',sans-serif; font-size:clamp(24px,2.6vw,34px); color:var(--lime)}
   .hf .t{font-size:13px; color:var(--dim); max-width:150px; line-height:1.45; margin-top:4px}
   .hero-cta{margin-top:38px; display:flex; gap:14px; flex-wrap:wrap}
-  .hero-banner{border-radius:20px; overflow:hidden; position:relative; height:100%; min-height:320px}
+  .hero-banner{border-radius:20px; overflow:hidden; position:relative; height:100%; min-height:420px}
   .hero-banner img{width:100%; height:100%; object-fit:cover; position:absolute; inset:0}
   .hero-banner::after{
     content:''; position:absolute; inset:0;
-    background:linear-gradient(rgba(18,19,17,.55), rgba(18,19,17,.15));
+    background:linear-gradient(rgba(20,20,20,.55), rgba(20,20,20,.15));
     pointer-events:none;
   }
   .hero-banner .hb-cap{
@@ -108,7 +109,7 @@
   .btn{
     font-family:'Russo One',sans-serif; font-size:15px; text-transform:uppercase; letter-spacing:.04em;
     text-decoration:none; text-align:center; cursor:pointer; display:inline-block;
-    background:var(--lime); color:#121311; border:2px solid var(--lime);
+    background:var(--lime); color:#141414; border:2px solid var(--lime);
     padding:17px 36px; border-radius:14px; min-height:54px; transition:.15s;
   }
   .btn:hover{background:#fff; border-color:#fff}
@@ -120,6 +121,7 @@
     background:var(--panel); border:1px solid var(--line); border-radius:20px;
     padding:30px 32px 26px; height:100%;
   }
+  .punch ul{display:grid; grid-template-columns:1fr 1fr; column-gap:48px}
   .punch .pt{font-family:'Russo One',sans-serif; font-size:15px; text-transform:uppercase; color:var(--lime); margin-bottom:18px}
   .punch li{list-style:none; padding:11px 0; border-bottom:1px dashed var(--line); font-size:15.5px; font-weight:500; color:var(--dim); display:flex; gap:12px}
   .punch li:last-child{border-bottom:none}
@@ -190,7 +192,7 @@
     transition:.15s;
   }
   .sw label:hover{border-color:var(--dim); color:var(--ink)}
-  .sw input:checked + label{background:var(--lime); border-color:var(--lime); color:#121311}
+  .sw input:checked + label{background:var(--lime); border-color:var(--lime); color:#141414}
   .sw input:focus-visible + label{outline:2px solid var(--lime); outline-offset:2px}
   .debt-wrap{display:none; margin-top:14px}
   .debt-wrap.show{display:block}
@@ -204,7 +206,7 @@
   /* чек */
   .check-col{position:sticky; top:96px}
   .receipt{
-    background:#f5f3e8; color:#20221c; padding:30px 26px 26px; position:relative;
+    background:#f5f3e8; color:#202020; padding:30px 26px 26px; position:relative;
     font-family:'Jost',sans-serif;
     box-shadow:0 30px 70px -30px rgba(0,0,0,.7);
   }
@@ -225,10 +227,10 @@
   .r-line .v{font-weight:700; text-align:right}
   .r-sum{margin-top:14px; border-top:2px dashed #b9b5a4; padding-top:14px; text-align:center}
   .r-sum .s-l{font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:#6f7266}
-  .r-sum .s-v{font-family:'Russo One',sans-serif; font-size:clamp(26px,3vw,36px); line-height:1.1; margin-top:6px; color:#20221c}
+  .r-sum .s-v{font-family:'Russo One',sans-serif; font-size:clamp(26px,3vw,36px); line-height:1.1; margin-top:6px; color:#202020}
   .r-sum .s-note{font-size:12.5px; color:#6f7266; margin-top:6px}
   .r-call{
-    margin-top:16px; background:#20221c; color:#f5f3e8; border-radius:10px;
+    margin-top:16px; background:#202020; color:#f5f3e8; border-radius:10px;
     padding:13px 16px; font-size:13.5px; text-align:center;
   }
   .r-call a{color:var(--lime); font-family:'Russo One',sans-serif; font-size:16px; text-decoration:none; white-space:nowrap}
@@ -236,7 +238,7 @@
   .r-apply{
     margin-top:12px; width:100%; border:none; cursor:pointer;
     font-family:'Russo One',sans-serif; font-size:14px; text-transform:uppercase;
-    background:#20221c; color:var(--lime); border-radius:10px; padding:13px 16px;
+    background:#202020; color:var(--lime); border-radius:10px; padding:13px 16px;
   }
   .r-apply:hover{background:#000}
   .r-foot{margin-top:14px; text-align:center; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:#6f7266}
@@ -252,7 +254,7 @@
   .tag.s1{font-size:clamp(20px,2.6vw,34px); background:var(--panel); border-color:transparent}
   .tag.s2{font-size:clamp(15px,1.8vw,22px); color:var(--dim); transform:rotate(-2deg)}
   .tag.s3{font-size:clamp(13px,1.4vw,17px); color:var(--dim); transform:rotate(1.5deg)}
-  .tag.acc{background:var(--lime); color:#121311; border-color:var(--lime)}
+  .tag.acc{background:var(--lime); color:#141414; border-color:var(--lime)}
   .tags-note{margin-top:28px; color:var(--dim); font-size:14px; max-width:520px; font-weight:500}
 
   /* ===== галерея выкупов ===== */
@@ -364,13 +366,13 @@
   .to-top:hover{border-color:var(--lime)}
   .mob-bar{
     display:none; position:fixed; left:0; right:0; bottom:0; z-index:65;
-    background:rgba(18,19,17,.96); border-top:1px solid var(--line);
+    background:rgba(20,20,20,.96); border-top:1px solid var(--line);
     padding:10px 14px calc(10px + env(safe-area-inset-bottom));
     gap:10px;
   }
   .mob-bar a{flex:1; text-align:center; text-decoration:none; border-radius:12px;
     font-family:'Russo One',sans-serif; font-size:13.5px; text-transform:uppercase; padding:14px 0}
-  .mob-bar .m1{background:var(--lime); color:#121311}
+  .mob-bar .m1{background:var(--lime); color:#141414}
   .mob-bar .m2{border:1.5px solid var(--line); color:var(--ink)}
 
 
@@ -415,13 +417,16 @@
   }
   @media (max-width:720px){
     .hero-banner{min-height:230px}
+    .hero h1{margin-left:0}
+    .geo-line{overflow-wrap:anywhere}
+    .punch ul{grid-template-columns:1fr}
     body{font-size:15.5px}
     section{padding-left:18px; padding-right:18px; padding-top:72px}
     :root{--pad:18px; --gap:24px}
     .top-in{padding:12px 18px}
     .top nav{
       display:none; position:absolute; top:100%; left:0; right:0;
-      background:rgba(18,19,17,.98); border-bottom:1px solid var(--line);
+      background:rgba(20,20,20,.98); border-bottom:1px solid var(--line);
       flex-direction:column; padding:12px 18px 18px; gap:4px;
     }
     .top.nav-open nav{display:flex}
@@ -488,6 +493,15 @@
       </div>
     </div>
     <div class="c5">
+      <div class="hero-banner">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=1200" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=800 800w, https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=1200 1200w, https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=1800 1800w, https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=2400 2400w" sizes="(max-width:1100px) 100vw, 36vw" alt="Автомобиль для выкупа" fetchpriority="high" decoding="async" style="width:100%;height:100%;object-fit:cover;background:var(--panel2)">
+        <div class="hb-cap">выкупаем любые автомобили · магнитогорск и район</div>
+      </div>
+
+    </div>
+  </div>
+  <div class="g12" style="margin-top:var(--gap)">
+    <div class="c12">
       <aside class="punch" aria-label="Условия выкупа">
         <div class="pt">Условия без звёздочек</div>
         <ul>
@@ -498,14 +512,6 @@
           <li><b>Документы берём на себя</b> — снятие с учёта и перерегистрация</li>
         </ul>
       </aside>
-    </div>
-  </div>
-  <div class="g12" style="margin-top:var(--gap)">
-    <div class="c12">
-      <div class="hero-banner">
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=1200" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=800 800w, https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=1200 1200w, https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=1800 1800w, https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20%282024%29%20%2854537625025%29.jpg?width=2400 2400w" sizes="(max-width:1100px) 100vw, 42vw" alt="Автомобиль для выкупа" fetchpriority="high" decoding="async" style="width:100%;height:100%;object-fit:cover;background:var(--panel2)">
-        <div class="hb-cap">выкупаем любые автомобили · магнитогорск и район</div>
-      </div>
     </div>
   </div>
 </section>
@@ -896,11 +902,7 @@
       <a href="#gallery">Примеры сделок</a>
       <a href="#faq">Вопросы и ответы</a>
     </nav>
-    <div class="sig">
-      <div class="role">владелец и автор проекта</div>
-      <div class="name">Яковлев А. С.</div>
-      <div class="ver">v3.2 · 02.12.2026 · адаптив от 360 px · Chrome / Firefox / Safari</div>
-    </div>
+    
   </div>
 </footer>
 

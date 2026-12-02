@@ -22,7 +22,7 @@
     --lime-d:#7f9c2a;
     --gap:32px;
     --pad:36px;
-    --max:1320px;
+    --max:1440px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
@@ -418,6 +418,62 @@
     body{padding-bottom:70px}
     footer{padding-bottom:34px}
   }
+
+  /* ===== анимации наведения (v3.0) ===== */
+  .btn, .top-tel{transition:transform .25s ease, box-shadow .25s ease, background .25s ease, border-color .25s ease, color .25s ease}
+  .punch, .fnote, .step{transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease}
+  .g-card{transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease}
+  .g-card img{transition:transform .4s ease}
+  .rr .rn, .rr .rv2{transition:color .25s ease, transform .25s ease}
+  .tag{transition:transform .25s ease, border-color .25s ease, color .25s ease, background .25s ease}
+  .faq-q{transition:color .2s ease}
+  .faq-q .fx{transition:transform .2s ease, color .2s ease}
+  .top nav a{transition:background .2s ease, color .2s ease}
+  .fld input, .fld select, .fld textarea, .csel, .debt-wrap input{transition:border-color .2s ease}
+
+  @media (hover:hover) and (pointer:fine){
+    .btn:hover, .top-tel:hover{transform:translateY(-3px); box-shadow:0 10px 26px -10px rgba(200,245,66,.45)}
+    .punch:hover, .fnote:hover, .step:hover{transform:translateY(-6px); border-color:var(--lime); box-shadow:0 18px 40px -22px rgba(0,0,0,.75)}
+    .g-card:hover{transform:translateY(-6px); border-color:var(--lime); box-shadow:0 18px 40px -22px rgba(0,0,0,.75)}
+    .g-card:hover img{transform:scale(1.05)}
+    .hero-banner img{transition:transform .6s ease}
+    .hero-banner:hover img{transform:scale(1.03)}
+    .rr:hover .rn{color:var(--lime)}
+    .rr:hover .rv2{transform:translateX(-6px)}
+    .tag:hover{transform:translateY(-4px) rotate(0deg)}
+    .faq-q:hover{color:var(--lime)}
+    .faq-q:hover .fx{transform:rotate(14deg)}
+    .rr{transition:border-color .25s ease}
+    .rr:hover{border-color:var(--lime-d)}
+  }
+  .faq-q .fx{transform:rotate(0)}
+  .faq-item.open .faq-q .fx{transform:rotate(45deg)}
+
+  /* телефон в заявке: подчёркивание растёт слева направо */
+  .apply-tel{position:relative; border-bottom:none; padding-bottom:6px}
+  .apply-tel::after{
+    content:""; position:absolute; left:0; bottom:0; height:3px; width:100%;
+    background:var(--lime); transform:scaleX(0); transform-origin:left center;
+    transition:transform .3s ease;
+  }
+  .apply-tel:hover::after{transform:scaleX(1)}
+  .apply-tel:hover{color:var(--lime); border-bottom:none}
+
+  /* шаги 2×2 на ноутбуках */
+  @media (max-width:1280px){
+    .step.c3{grid-column:span 6}
+  }
+  @media (max-width:720px){
+    .step.c3{grid-column:span 12}
+  }
+
+  /* плавная прокрутка и появление чека без резкости */
+  .receipt{transition:box-shadow .3s ease}
+
+  /* уважение к системной настройке "меньше движения" */
+  @media (prefers-reduced-motion:reduce){
+    *, *::before, *::after{animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important}
+  }
 </style>
 <script>
   function imgFail(el){
@@ -485,7 +541,7 @@
   <div class="g12" style="margin-top:var(--gap)">
     <div class="c12">
       <div class="hero-banner">
-        <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1552519507-da3d689f486e?w=1600&q=80" alt="Автомобиль для выкупа">
+        <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%201.5%20TSI%20R-Line%20(2024)%20(54537625025).jpg?width=1600" alt="Автомобиль для выкупа">
         <div class="hb-cap">выкупаем любые автомобили · магнитогорск и район</div>
       </div>
     </div>
@@ -658,7 +714,7 @@
   <p class="sub">Реальные сделки за последние месяцы: марка, состояние и сумма, которую получил владелец на руки.</p>
   <div class="g12" id="galleryGrid">
     <article class="g-card c4">
-      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80" alt="Kia Rio" loading="lazy">
+      <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kia%20Rio%20(UB)%20153622.jpg?width=1200" alt="Kia Rio" loading="lazy">
       <div class="g-info">
         <div class="g-title">Kia Rio</div>
         <div class="g-meta">2019 · 96 тыс. км · на ходу</div>
@@ -667,7 +723,7 @@
       </div>
     </article>
     <article class="g-card c4">
-      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800&q=80" alt="Lada Granta" loading="lazy">
+      <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/2017%20Lada%20Granta%20219010%20silver%20front.jpg?width=1200" alt="Lada Granta" loading="lazy">
       <div class="g-info">
         <div class="g-title">Lada Granta</div>
         <div class="g-meta">2017 · 180 тыс. км · битая, едет</div>
@@ -676,7 +732,7 @@
       </div>
     </article>
     <article class="g-card c4">
-      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80" alt="Toyota Camry" loading="lazy">
+      <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Toyota%20Camry%20(XV70)%2C%20Aug%202025%2001.jpg?width=1200" alt="Toyota Camry" loading="lazy">
       <div class="g-info">
         <div class="g-title">Toyota Camry</div>
         <div class="g-meta">2020 · 74 тыс. км · кредитная</div>
@@ -685,7 +741,7 @@
       </div>
     </article>
     <article class="g-card c4">
-      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="VW Tiguan" loading="lazy">
+      <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen%20Tiguan%202.0%20TDI%20(2018)%20(52173171531).jpg?width=1200" alt="VW Tiguan" loading="lazy">
       <div class="g-info">
         <div class="g-title">VW Tiguan</div>
         <div class="g-meta">2018 · 132 тыс. км · на ходу</div>
@@ -694,7 +750,7 @@
       </div>
     </article>
     <article class="g-card c4">
-      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80" alt="Lada Priora" loading="lazy">
+      <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lada%20Priora%20sedan%20silver%20front.jpg?width=1200" alt="Lada Priora" loading="lazy">
       <div class="g-info">
         <div class="g-title">Lada Priora</div>
         <div class="g-meta">2011 · 240 тыс. км · не на ходу</div>
@@ -703,7 +759,7 @@
       </div>
     </article>
     <article class="g-card c4">
-      <img onerror="imgFail(this)" src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=800&q=80" alt="Hyundai Creta" loading="lazy">
+      <img onerror="imgFail(this)" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hyundai%20Creta%202%20in%20Tomsk%2001.jpg?width=1200" alt="Hyundai Creta" loading="lazy">
       <div class="g-info">
         <div class="g-title">Hyundai Creta</div>
         <div class="g-meta">2021 · 58 тыс. км · дубликат ПТС</div>
@@ -856,7 +912,7 @@
     <div class="sig">
       <div class="role">владелец и автор проекта</div>
       <div class="name">Яковлев А. С.</div>
-      <div class="ver">v2.1 · 02.12.2026 · адаптив от 360 px · Chrome / Firefox / Safari</div>
+      <div class="ver">v3.0 · 02.12.2026 · адаптив от 360 px · Chrome / Firefox / Safari</div>
     </div>
   </div>
 </footer>
